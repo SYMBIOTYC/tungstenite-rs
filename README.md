@@ -88,3 +88,21 @@ Contributing
 ------------
 
 Please report bugs and make feature requests [here](https://github.com/snapview/tungstenite-rs/issues).
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY WebSocket transport / proxy integration sector mapping: **UNMAPPED** — no authoritative component-specific CY sector page was verified.
+- Remediation owner: SYMBIOTYC CY platform documentation
+- Remediation: document the SYMBIOTYC proxy-support delta and identify its canonical sector page before marking this repository compliant.
+- Upstream library documentation: [tungstenite-rs upstream](https://github.com/snapview/tungstenite-rs)
+
+### Ownership
+- SYMBIOTYC-specific WebSocket transport changes: this repository
+- Public platform contracts: SYMBIOTYC/CLOUD
+- Related CY integrations: SYMBIOTYC CY platform repositories
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
